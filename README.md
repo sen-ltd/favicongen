@@ -120,3 +120,9 @@ pytest
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/whats-actually-in-a-modern-favicon-set-and-why-everyone-gets-it-wrong-143j
+<!-- /sen-publish:links -->
